@@ -1,0 +1,10 @@
+ Volume in drive C has no label.
+ Volume Serial Number is 9EE6-D791
+
+ Directory of C:\Users\pvika\OneDrive\Desktop\GitProject
+
+10/04/2025  08:55 PM    <DIR>          .
+10/04/2025  08:52 PM    <DIR>          ..
+10/04/2025  08:55 PM                 0 text1.txt
+               1 File(s)              0 bytes
+               2 Dir(s)  42,741,456,896 bytes free
